@@ -1,0 +1,1125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Isabela Della Torre | Comunicação & Marca Empregadora</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Manrope:wght@200..800&family=Outfit:wght@400;500;600&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1/dist/lenis.min.js"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#00133A", /* The requested deep blue */
+                        "primary-dim": "#000b24",
+                        "primary-light": "#1a3673",
+                        "surface-bg": "#F8FAFC", /* Light gray for contrast with dark blue */
+                        "surface-alt": "#F1F5F9",
+                        "surface-light": "#FFFFFF",
+                        "text-main": "#0F172A",
+                        "text-muted": "#475569"
+                    },
+                    fontFamily: {
+                        "headline": ["Outfit", "sans-serif"],
+                        "body": ["Manrope", "sans-serif"],
+                        "label": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "1rem",
+                        "2xl": "1.5rem",
+                        "3xl": "2.5rem",
+                        "full": "9999px"
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'fade-up': 'fadeUp 0.8s ease-out forwards',
+                        'glow-pulse': 'glowPulse 4s ease-in-out infinite',
+                        'marquee-left': 'marqueeLeft 40s linear infinite',
+                        'marquee-right': 'marqueeRight 40s linear infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-15px)' },
+                        },
+                        fadeUp: {
+                            '0%': { opacity: '0', transform: 'translateY(20px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        },
+                        glowPulse: {
+                            '0%, 100%': { filter: 'drop-shadow(0 4px 15px rgba(0, 19, 58, 0.25))' },
+                            '50%': { filter: 'drop-shadow(0 8px 30px rgba(0, 19, 58, 0.4))' },
+                        },
+                        marqueeLeft: {
+                            '0%': { transform: 'translateX(0)' },
+                            '100%': { transform: 'translateX(-50%)' },
+                        },
+                        marqueeRight: {
+                            '0%': { transform: 'translateX(-50%)' },
+                            '100%': { transform: 'translateX(0)' },
+                        }
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        /* Smooth Scrolling handled by Lenis */
+        body {
+            font-family: 'Manrope', sans-serif;
+            background-color: #F8FAFC;
+            color: #0F172A;
+        }
+
+        .font-serif {
+            font-family: 'Outfit', sans-serif;
+            font-weight: 500;
+        }
+
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 24;
+            transition: all 0.3s ease;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(0, 19, 58, 0.15);
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+        }
+
+        .transition-standard {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .text-glow {
+            color: #00133A;
+            text-shadow: 0 4px 15px rgba(0, 19, 58, 0.3);
+        }
+
+        /* Hide scrollbar for slider */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        .mask-fade-edges {
+            mask-image: linear-gradient(to right, transparent, black 15%, black 85%, transparent);
+            -webkit-mask-image: linear-gradient(to right, transparent, black 15%, black 85%, transparent);
+        }
+
+        .hover\:pause-animation:hover {
+            animation-play-state: paused;
+        }
+
+        @media (min-width: 1024px) {
+            #floating {
+                margin-top: -30px !important;
+            }
+        }
+    </style>
+</head>
+
+<body class="bg-surface-bg selection:bg-primary-light selection:text-white overflow-x-hidden">
+
+    <nav
+        class="fixed top-0 w-full z-50 bg-[#F8FAFC]/90 backdrop-blur-xl border-b border-primary/10 shadow-[0_4px_30px_rgba(0,0,0,0.05)]">
+        <div class="flex justify-between items-center px-4 md:px-8 py-3 md:py-5 max-w-screen-2xl mx-auto relative z-50">
+            <div class="text-xl md:text-2xl font-serif tracking-tight text-text-main flex items-center gap-1 md:gap-2">
+                Isabela Della Torre<span class="text-primary">.</span>
+            </div>
+
+            <div class="hidden md:flex items-center gap-12">
+                <a class="text-text-muted hover:text-primary transition-all duration-300 font-body text-sm tracking-wide"
+                    href="#insights">Expertise</a>
+                <a class="text-text-muted hover:text-primary transition-all duration-300 font-body text-sm tracking-wide"
+                    href="#services">Metodologia</a>
+                <a class="text-text-muted hover:text-primary transition-all duration-300 font-body text-sm tracking-wide"
+                    href="#about">Sobre Mim</a>
+                <a class="text-text-muted hover:text-primary transition-all duration-300 font-body text-sm tracking-wide"
+                    href="#experience">Trajetória</a>
+            </div>
+
+            <div class="flex items-center gap-3">
+                <a href="#contact"
+                    class="inline-block bg-transparent border-2 border-primary text-primary px-4 py-1.5 md:px-8 md:py-2.5 text-sm md:text-base rounded-full font-body font-bold transition-standard hover:bg-primary hover:text-white hover:shadow-[0_8px_25px_rgba(0,19,58,0.3)] hover:-translate-y-0.5 active:scale-95 text-center whitespace-nowrap">
+                    Fale Comigo
+                </a>
+
+                <button id="mobileMenuToggle"
+                    class="md:hidden text-text-main p-1 hover:text-primary focus:outline-none transition-colors">
+                    <span class="material-symbols-outlined text-[28px]" id="menuIcon">menu</span>
+                </button>
+            </div>
+        </div>
+
+        <div id="mobileMenu"
+            class="md:hidden fixed inset-0 bg-[#F8FAFC]/95 backdrop-blur-2xl flex flex-col items-center justify-center gap-8 opacity-0 pointer-events-none transition-all duration-300 z-40 h-screen">
+            <a class="mobile-link text-text-main hover:text-primary transition-colors text-2xl font-serif tracking-wide"
+                href="#insights">Expertise</a>
+            <a class="mobile-link text-text-main hover:text-primary transition-colors text-2xl font-serif tracking-wide"
+                href="#services">Metodologia</a>
+            <a class="mobile-link text-text-main hover:text-primary transition-colors text-2xl font-serif tracking-wide"
+                href="#about">Sobre Mim</a>
+            <a class="mobile-link text-text-main hover:text-primary transition-colors text-2xl font-serif tracking-wide"
+                href="#experience">Trajetória</a>
+        </div>
+    </nav>
+
+    <main>
+        <section
+            class="relative max-w-screen-2xl mx-auto px-6 md:px-12 pt-32 lg:pt-40 pb-20 flex flex-col lg:grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+
+            <div class="space-y-8 animate-fade-up order-2 lg:order-1 mt-4 lg:mt-0">
+                <div
+                    class="inline-flex items-center gap-2 px-4 py-1.5 bg-primary/10 border border-primary/30 rounded-full text-primary text-xs font-bold tracking-wider uppercase shadow-sm">
+                    <span class="material-symbols-outlined text-primary text-base">campaign</span>
+                    Cultura & Marca Empregadora
+                </div>
+                <h1 class="text-5xl md:text-7xl leading-[1.05] text-text-main tracking-tight font-medium"
+                    style="font-family: 'Roboto', sans-serif;">
+                    Comunicação que transforma <br /><span class="text-glow font-bold">cultura em ação.</span>
+                </h1>
+                <p class="text-lg md:text-xl text-text-muted font-body max-w-lg leading-relaxed">
+                    Comunicadora com formação em Psicologia. Construo mensagens, experiências e rituais que aproximam
+                    pessoas do negócio e fortalecem o engajamento.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 pt-4">
+                    <a href="#contact"
+                        class="inline-block bg-primary text-white px-10 py-4 rounded-full font-bold text-lg shadow-[0_4px_15px_rgba(0,19,58,0.3)] transition-standard hover:shadow-[0_8px_25px_rgba(0,19,58,0.5)] hover:-translate-y-1 active:scale-95 text-center">
+                        Vamos Conversar
+                    </a>
+                    <a href="#about"
+                        class="inline-block border-2 border-text-muted text-text-muted px-10 py-4 rounded-full font-bold text-lg hover:border-primary hover:text-primary transition-standard active:scale-95 text-center">
+                        Conheça Minha História
+                    </a>
+                </div>
+            </div>
+
+            <div class="relative flex justify-center animate-fade-up order-1 lg:order-2 w-full max-w-md mx-auto"
+                style="animation-delay: 0.2s;">
+                <div
+                    class="relative z-10 w-full aspect-[4/5] rounded-3xl overflow-hidden shadow-[0_15px_40px_rgba(0,0,0,0.15)] ring-4 ring-primary/20 animate-float">
+                    <img alt="Isabela Della Torre" class="w-full h-full object-cover"
+                        src="https://media.licdn.com/dms/image/v2/D4D03AQHGeAVCDEposQ/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1723634226222?e=1777507200&v=beta&t=odqGvFOtdnQEr2KNOhLZEuSdxdAPFW0oJcT0Irb6jP8"
+                        onerror="this.onerror=null; this.src='https://via.placeholder.com/400x500/F1F5F9/00133A?text=Isabela+Della+Torre'" />
+                </div>
+
+                <div class="absolute z-20 glass-card p-3 sm:p-4 rounded-2xl flex items-center justify-center gap-3 w-max max-w-[90%] h-fit -bottom-6 left-0 right-0 mx-auto md:w-max md:max-w-none md:bottom-auto md:top-1/4 md:right-auto md:-left-12 lg:-left-32 md:mx-0 animate-float"
+                    style="animation-delay: 0.5s;">
+                    <div
+                        class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center shadow-sm shrink-0">
+                        <span class="material-symbols-outlined text-primary"
+                            style="font-variation-settings: 'wght' 400">groups</span>
+                    </div>
+                    <div>
+                        <div class="text-[10px] text-text-muted font-bold uppercase tracking-tighter">Engajamento</div>
+                        <div class="text-sm font-bold text-text-main truncate">Histórias Reais & Conexão</div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <section id="experience" class="py-10 bg-surface-alt border-y border-primary/10 overflow-hidden relative">
+            <div
+                class="absolute inset-0 bg-gradient-to-r from-surface-alt via-transparent to-surface-alt z-10 pointer-events-none">
+            </div>
+            <div
+                class="max-w-screen-2xl mx-auto px-6 md:px-8 flex flex-col md:flex-row items-center gap-8 md:gap-16 lg:gap-20 opacity-80 hover:opacity-100 transition-standard duration-500 relative z-0">
+
+                <div class="flex items-center gap-5 shrink-0 relative z-20 md:min-w-[320px]">
+                    <div
+                        class="w-14 h-14 rounded-full border border-primary/20 flex items-center justify-center bg-primary/5 shadow-sm shrink-0">
+                        <span class="material-symbols-outlined text-primary text-[28px]"
+                            style="font-variation-settings: 'wght' 300;">business_center</span>
+                    </div>
+                    <div class="flex flex-col justify-center">
+                        <span class="text-[15px] font-serif text-text-main font-semibold leading-tight mb-1">Trajetória
+                            Profissional</span>
+                        <span
+                            class="text-[14px] font-bold uppercase tracking-[0.25em] text-primary leading-tight">Experiência</span>
+                    </div>
+                    <div
+                        class="hidden md:block w-px h-14 bg-gradient-to-b from-transparent via-primary/30 to-transparent ml-auto">
+                    </div>
+                </div>
+
+                <div class="relative flex overflow-hidden w-full mask-fade-edges z-0">
+                    <div class="flex w-fit animate-marquee-left hover:pause-animation">
+                        <div
+                            class="flex shrink-0 items-center gap-12 px-6 font-serif text-2xl md:text-3xl text-text-muted whitespace-nowrap">
+                            <span class="hover:text-primary transition-all cursor-default">Grupo Petrópolis</span>
+                            <div class="w-2 h-2 rotate-45 bg-primary"></div>
+                            <span class="hover:text-primary transition-all cursor-default">Cia DPaschoal</span>
+                            <div class="w-2 h-2 rotate-45 bg-primary"></div>
+                            <span class="hover:text-primary transition-all cursor-default">PUC-Campinas</span>
+                            <div class="w-2 h-2 rotate-45 bg-primary"></div>
+                            <span class="hover:text-primary transition-all cursor-default">PUCRS</span>
+                            <div class="w-2 h-2 rotate-45 bg-primary"></div>
+                            <span class="hover:text-primary transition-all cursor-default">Movimento Mulher 360</span>
+                            <div class="w-2 h-2 rotate-45 bg-primary"></div>
+                        </div>
+                        <div
+                            class="flex shrink-0 items-center gap-12 px-6 font-serif text-2xl md:text-3xl text-text-muted whitespace-nowrap">
+                            <span class="hover:text-primary transition-all cursor-default">Grupo Petrópolis</span>
+                            <div class="w-2 h-2 rotate-45 bg-primary"></div>
+                            <span class="hover:text-primary transition-all cursor-default">Cia DPaschoal</span>
+                            <div class="w-2 h-2 rotate-45 bg-primary"></div>
+                            <span class="hover:text-primary transition-all cursor-default">PUC-Campinas</span>
+                            <div class="w-2 h-2 rotate-45 bg-primary"></div>
+                            <span class="hover:text-primary transition-all cursor-default">PUCRS</span>
+                            <div class="w-2 h-2 rotate-45 bg-primary"></div>
+                            <span class="hover:text-primary transition-all cursor-default">Movimento Mulher 360</span>
+                            <div class="w-2 h-2 rotate-45 bg-primary"></div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="about"
+            class="max-w-screen-2xl mx-auto px-6 md:px-12 py-24 grid grid-cols-1 lg:grid-cols-12 gap-16 lg:gap-12 items-center">
+
+            <div class="lg:col-span-5 relative flex justify-center animate-fade-up">
+                <div class="relative w-full max-w-md mx-auto">
+                    <div class="absolute inset-0 bg-primary/10 blur-[80px] rounded-full scale-90"></div>
+
+                    <div
+                        class="relative z-10 w-full aspect-[4/5] rounded-3xl overflow-hidden shadow-[0_15px_40px_rgba(0,0,0,0.15)] ring-4 ring-primary/20 animate-float">
+                        <img alt="Comunicação Interna" class="w-full h-full object-cover"
+                            src="https://media.licdn.com/dms/image/v2/D4D22AQGsz-sTOy8Ngg/feedshare-shrink_1280/B4DZpUW7nSJMAs-/0/1762351896650?e=1777507200&v=beta&t=8zQlKHAbyPNNJx6frc-RMMioAVR710njx8EkcfkbFIk"
+                            onerror="this.onerror=null; this.src='https://via.placeholder.com/400x500/F1F5F9/00133A?text=Cultura+Corporativa'" />
+                        <div class="absolute inset-0 ring-1 ring-inset ring-black/5 rounded-3xl pointer-events-none">
+                        </div>
+                    </div>
+
+                    <div id="floating"
+                        class="absolute z-20 glass-card p-3 sm:p-4 rounded-2xl flex items-center justify-center gap-3 w-max max-w-[90%] h-fit -bottom-6 left-0 right-0 mx-auto md:w-max md:max-w-none md:bottom-auto md:top-1/4 md:left-auto md:-right-12 lg:-right-24 xl:-right-32 md:mx-0 animate-float"
+                        style="animation-delay: 0.5s;">
+                        <div
+                            class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center shadow-sm shrink-0">
+                            <span class="material-symbols-outlined text-primary"
+                                style="font-variation-settings: 'wght' 400">psychology</span>
+                        </div>
+                        <div>
+                            <div class="text-[10px] text-text-muted font-bold uppercase tracking-tighter">Psicologia
+                                Organizacional
+                            </div>
+                            <div class="text-sm font-bold text-text-main truncate">Marca Empregadora</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="lg:col-span-6 lg:col-start-7 space-y-10 animate-fade-up" style="animation-delay: 0.2s;">
+                <h2 class="text-4xl md:text-5xl font-serif text-text-main leading-tight">A cultura não pode ficar <span
+                        class="text-glow">só no discurso.</span></h2>
+                <div class="space-y-6 text-lg text-text-muted leading-relaxed font-body">
+                    <p>Minha trajetória nasce da escuta e se traduz em mensagens, experiências e rituais que aproximam
+                        as pessoas do negócio e dão significado à jornada de cada colaborador.</p>
+                    <p>No meu dia a dia, transformo estratégias em comunicação clara, campanhas vivas e experiências
+                        culturais que fazem sentido para diferentes públicos. Gosto de tirar ideias do papel e organizar
+                        o caos para que a cultura seja vivenciada de verdade.</p>
+                    <p>Atualmente no Grupo Petrópolis, garanto que o nosso jeito de ser seja percebido nas conversas,
+                        nos canais e nas atitudes que sustentam a empresa de dentro para fora.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="insights"
+            class="bg-surface-light py-24 md:py-32 border-y border-primary/10 relative overflow-hidden">
+            <div class="max-w-4xl mx-auto text-center mb-16 md:mb-20 px-6 md:px-8 relative z-20">
+                <h2 class="text-4xl md:text-5xl lg:text-[56px] text-text-main mb-6 tracking-tight leading-tight"
+                    style="font-family: 'Playfair Display', serif;">Áreas de Atuação.</h2>
+                <p class="text-text-muted text-lg md:text-xl leading-[1.6] max-w-2xl mx-auto"
+                    style="font-family: 'Inter', sans-serif;">Gestão estratégica focada na evolução das pessoas e na
+                    consistência da comunicação corporativa.</p>
+            </div>
+
+            <div class="relative max-w-7xl mx-auto px-6 md:px-12">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-10 relative z-10 items-stretch">
+
+                    <div
+                        class="bg-surface-light p-8 md:p-10 lg:p-12 rounded-[16px] border border-primary/10 shadow-[0_8px_30px_rgba(0,0,0,0.04)] hover:shadow-[0_15px_40px_rgba(0,19,58,0.08)] hover:border-primary hover:-translate-y-2 transition-all duration-300 ease-out group">
+                        <div
+                            class="w-14 h-14 rounded-2xl bg-primary/5 flex items-center justify-center mb-8 mx-auto md:mx-0 group-hover:bg-primary/10 transition-all">
+                            <span class="material-symbols-outlined text-primary text-[28px]"
+                                style="font-variation-settings: 'wght' 200">campaign</span>
+                        </div>
+                        <h3 class="text-[26px] text-text-main mb-4 text-center md:text-left tracking-tight"
+                            style="font-family: 'Playfair Display', serif;">Marca Empregadora</h3>
+                        <p class="text-text-muted text-base leading-[1.6] text-center md:text-left"
+                            style="font-family: 'Inter', sans-serif;">Desenvolvimento de estratégias para atração e
+                            retenção de talentos, fortalecendo a presença digital (LinkedIn, Glassdoor) e a percepção no
+                            mercado.</p>
+                    </div>
+
+                    <div
+                        class="bg-surface-light p-8 md:p-10 lg:p-12 rounded-[16px] border border-primary/10 shadow-[0_8px_30px_rgba(0,0,0,0.04)] hover:shadow-[0_15px_40px_rgba(0,19,58,0.08)] hover:border-primary hover:-translate-y-2 transition-all duration-300 ease-out group">
+                        <div
+                            class="w-14 h-14 rounded-2xl bg-primary/5 flex items-center justify-center mb-8 mx-auto md:mx-0 group-hover:bg-primary/10 transition-all">
+                            <span class="material-symbols-outlined text-primary text-[28px]"
+                                style="font-variation-settings: 'wght' 200">forum</span>
+                        </div>
+                        <h3 class="text-[26px] text-text-main mb-4 text-center md:text-left tracking-tight"
+                            style="font-family: 'Playfair Display', serif;">Comunicação Interna</h3>
+                        <p class="text-text-muted text-base leading-[1.6] text-center md:text-left"
+                            style="font-family: 'Inter', sans-serif;">Criação de conteúdos informativos, gestão de
+                            canais corporativos e campanhas de endomarketing que motivam e conectam equipes.</p>
+                    </div>
+
+                    <div
+                        class="bg-surface-light p-8 md:p-10 lg:p-12 rounded-[16px] border border-primary/10 shadow-[0_8px_30px_rgba(0,0,0,0.04)] hover:shadow-[0_15px_40px_rgba(0,19,58,0.08)] hover:border-primary hover:-translate-y-2 transition-all duration-300 ease-out group">
+                        <div
+                            class="w-14 h-14 rounded-2xl bg-primary/5 flex items-center justify-center mb-8 mx-auto md:mx-0 group-hover:bg-primary/10 transition-all">
+                            <span class="material-symbols-outlined text-primary text-[28px]"
+                                style="font-variation-settings: 'wght' 200">map</span>
+                        </div>
+                        <h3 class="text-[26px] text-text-main mb-4 text-center md:text-left tracking-tight"
+                            style="font-family: 'Playfair Display', serif;">Experiência do Colaborador</h3>
+                        <p class="text-text-muted text-base leading-[1.6] text-center md:text-left"
+                            style="font-family: 'Inter', sans-serif;">Curadoria da jornada de ponta a ponta, alinhando
+                            cultura, processos e práticas de RH para materializar os valores na vivência real.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="max-w-screen-2xl mx-auto px-6 md:px-12 py-24 relative">
+            <div class="absolute left-0 top-1/2 w-72 h-72 bg-primary/5 blur-[100px] rounded-full -z-10"></div>
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
+                <div class="max-w-xl">
+                    <span
+                        class="text-primary font-bold tracking-[0.2em] uppercase text-[10px] mb-4 block">Metodologia</span>
+                    <h2 class="text-5xl md:text-6xl font-serif text-text-main leading-tight">Do planejamento à
+                        <br /><span class="font-medium text-glow">vivência real.</span>
+                    </h2>
+                </div>
+                <p class="text-text-muted text-lg max-w-xs md:text-right border-r-2 border-primary pr-6">Transformando
+                    estratégias de RH em ações de impacto duradouro.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 md:gap-10">
+                <div
+                    class="group bg-surface-light border border-primary/10 rounded-3xl p-8 md:p-10 flex flex-col justify-between min-h-[400px] md:min-h-[440px] shadow-[0_5px_20px_rgba(0,0,0,0.04)] hover:shadow-[0_15px_35px_rgba(0,19,58,0.08)] hover:border-primary transition-all duration-500 hover:-translate-y-3">
+                    <div>
+                        <div
+                            class="w-14 h-14 mb-8 flex items-center justify-center rounded-xl bg-gradient-to-br from-primary/20 to-primary/5 transition-all duration-500 group-hover:scale-110">
+                            <span class="material-symbols-outlined text-primary text-4xl">celebration</span>
+                        </div>
+                        <h3 class="text-2xl font-serif mb-4 text-text-main">Eventos & Rituais</h3>
+                        <p class="text-text-muted text-sm leading-relaxed">Organização de premiações e encontros (como o
+                            ProtagonizaRH) que valorizam iniciativas inovadoras e tangibilizam a cultura da empresa.</p>
+                    </div>
+                    <a href="#contact"
+                        class="inline-flex mt-8 text-primary font-bold items-center gap-2 group-hover:translate-x-1 transition-all duration-300">
+                        Saiba mais <span
+                            class="material-symbols-outlined text-xl -rotate-[30deg] translate-y-1 group-hover:translate-x-2 group-hover:translate-y-2">arrow_downward</span>
+                    </a>
+                </div>
+
+                <div
+                    class="group bg-surface-light border border-primary/10 rounded-3xl p-8 md:p-10 flex flex-col justify-between min-h-[400px] md:min-h-[440px] shadow-[0_5px_20px_rgba(0,0,0,0.04)] hover:shadow-[0_15px_35px_rgba(0,19,58,0.08)] hover:border-primary transition-all duration-500 hover:-translate-y-3">
+                    <div>
+                        <div
+                            class="w-14 h-14 mb-8 flex items-center justify-center rounded-xl bg-gradient-to-br from-primary/20 to-primary/5 transition-all duration-500 group-hover:scale-110">
+                            <span class="material-symbols-outlined text-primary text-4xl">travel_explore</span>
+                        </div>
+                        <h3 class="text-2xl font-serif mb-4 text-text-main">Marketing de Recrutamento</h3>
+                        <p class="text-text-muted text-sm leading-relaxed">Posicionamento de marca e execução de
+                            campanhas de atração para conectar os melhores talentos ao propósito e objetivos do negócio.
+                        </p>
+                    </div>
+                    <a href="#contact"
+                        class="inline-flex mt-8 text-primary font-bold items-center gap-2 group-hover:translate-x-1 transition-all duration-300">
+                        Saiba mais <span
+                            class="material-symbols-outlined text-xl -rotate-[30deg] translate-y-1 group-hover:translate-x-2 group-hover:translate-y-2">arrow_downward</span>
+                    </a>
+                </div>
+
+                <div
+                    class="group bg-surface-light border border-primary/10 rounded-3xl p-8 md:p-10 flex flex-col justify-between min-h-[400px] md:min-h-[440px] shadow-[0_5px_20px_rgba(0,0,0,0.04)] hover:shadow-[0_15px_35px_rgba(0,19,58,0.08)] hover:border-primary transition-all duration-500 hover:-translate-y-3">
+                    <div>
+                        <div
+                            class="w-14 h-14 mb-8 flex items-center justify-center rounded-xl bg-gradient-to-br from-primary/20 to-primary/5 transition-all duration-500 group-hover:scale-110">
+                            <span class="material-symbols-outlined text-primary text-4xl">diversity_1</span>
+                        </div>
+                        <h3 class="text-2xl font-serif mb-4 text-text-main">Diversidade & Inclusão</h3>
+                        <p class="text-text-muted text-sm leading-relaxed">Apoio e participação ativa em comitês de D&I
+                            e movimentos em prol da equidade e transformação social no mundo corporativo.</p>
+                    </div>
+                    <a href="#contact"
+                        class="inline-flex mt-8 text-primary font-bold items-center gap-2 group-hover:translate-x-1 transition-all duration-300">
+                        Saiba mais <span
+                            class="material-symbols-outlined text-xl -rotate-[30deg] translate-y-1 group-hover:translate-x-2 group-hover:translate-y-2">arrow_downward</span>
+                    </a>
+                </div>
+
+                <div
+                    class="group bg-surface-light border border-primary/10 rounded-3xl p-8 md:p-10 flex flex-col justify-between min-h-[400px] md:min-h-[440px] shadow-[0_5px_20px_rgba(0,0,0,0.04)] hover:shadow-[0_15px_35px_rgba(0,19,58,0.08)] hover:border-primary transition-all duration-500 hover:-translate-y-3">
+                    <div>
+                        <div
+                            class="w-14 h-14 mb-8 flex items-center justify-center rounded-xl bg-gradient-to-br from-primary/20 to-primary/5 transition-all duration-500 group-hover:scale-110">
+                            <span class="material-symbols-outlined text-primary text-4xl">task_alt</span>
+                        </div>
+                        <h3 class="text-2xl font-serif mb-4 text-text-main">Gestão de Projetos</h3>
+                        <p class="text-text-muted text-sm leading-relaxed">Organização do calendário anual, controle de
+                            iniciativas e interface estratégica com agências para assegurar entregas consistentes e
+                            vivas.</p>
+                    </div>
+                    <a href="#contact"
+                        class="inline-flex mt-8 text-primary font-bold items-center gap-2 group-hover:translate-x-1 transition-all duration-300">
+                        Saiba mais <span
+                            class="material-symbols-outlined text-xl -rotate-[30deg] translate-y-1 group-hover:translate-x-2 group-hover:translate-y-2">arrow_downward</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-24 relative overflow-hidden bg-surface-alt border-y border-primary/10">
+            <div class="absolute inset-0 bg-gradient-to-br from-surface-alt via-transparent to-primary/5 -z-10"></div>
+
+            <div class="max-w-screen-2xl mx-auto px-6 md:px-8 mb-16 text-center relative z-10">
+                <span class="text-primary font-bold uppercase tracking-[0.3em] text-[10px]">Reconhecimento</span>
+                <h2 class="text-4xl md:text-5xl font-serif text-text-main mt-4">O que dizem os parceiros</h2>
+            </div>
+
+            <div class="relative flex overflow-hidden w-full mask-fade-edges pb-6">
+                <div class="flex w-max animate-marquee-right hover:pause-animation">
+                    <div class="flex shrink-0">
+                        <div
+                            class="w-[300px] sm:w-[350px] md:w-[450px] flex-shrink-0 bg-surface-light p-6 sm:p-8 rounded-3xl flex flex-col justify-between shadow-[0_10px_30px_rgba(0,0,0,0.04)] hover:shadow-[0_15px_40px_rgba(0,19,58,0.08)] border border-primary/10 hover:border-primary/40 transition-all duration-300 mx-4">
+                            <div class="flex text-primary mb-4 gap-1">
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star</span>
+                            </div>
+                            <p class="text-base md:text-lg font-body text-text-muted leading-relaxed mb-8">
+                                "Profissional incrível, com entregas de extrema qualidade, agilidade, proatividade...
+                                com perfil muito acolhedor, carismático e criativo."
+                            </p>
+                            <div class="flex items-center gap-4 mt-auto">
+                                <div
+                                    class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center border border-primary/20 shrink-0">
+                                    <span class="material-symbols-outlined text-primary">person</span>
+                                </div>
+                                <div>
+                                    <p class="font-serif text-lg text-text-main leading-none mb-1">Gabriel Marin Bim</p>
+                                    <p class="text-[10px] font-bold uppercase tracking-widest text-text-muted">Talent
+                                        Acquisition Manager</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div
+                            class="w-[300px] sm:w-[350px] md:w-[450px] flex-shrink-0 bg-surface-light p-6 sm:p-8 rounded-3xl flex flex-col justify-between shadow-[0_10px_30px_rgba(0,0,0,0.04)] hover:shadow-[0_15px_40px_rgba(0,19,58,0.08)] border border-primary/10 hover:border-primary/40 transition-all duration-300 mx-4">
+                            <div class="flex text-primary mb-4 gap-1">
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star</span>
+                            </div>
+                            <p class="text-base md:text-lg font-body text-text-muted leading-relaxed mb-8">
+                                "Gratidão por acreditar e atuar ativamente na construção de jornadas mais consistentes e
+                                humanas conosco!"
+                            </p>
+                            <div class="flex items-center gap-4 mt-auto">
+                                <div
+                                    class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center border border-primary/20 shrink-0">
+                                    <span class="material-symbols-outlined text-primary">person</span>
+                                </div>
+                                <div>
+                                    <p class="font-serif text-lg text-text-main leading-none mb-1">Daiany Monteiro</p>
+                                    <p class="text-[10px] font-bold uppercase tracking-widest text-text-muted">Gestão de
+                                        RH</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div
+                            class="w-[300px] sm:w-[350px] md:w-[450px] flex-shrink-0 bg-surface-light p-6 sm:p-8 rounded-3xl flex flex-col justify-between shadow-[0_10px_30px_rgba(0,0,0,0.04)] hover:shadow-[0_15px_40px_rgba(0,19,58,0.08)] border border-primary/10 hover:border-primary/40 transition-all duration-300 mx-4">
+                            <div class="flex text-primary mb-4 gap-1">
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star_half</span>
+                            </div>
+                            <p class="text-base md:text-lg font-body text-text-muted leading-relaxed mb-8">
+                                "As histórias reais compartilhadas no nosso negócio mostram a força e o orgulho de
+                                pertencer à equipe."
+                            </p>
+                            <div class="flex items-center gap-4 mt-auto">
+                                <div
+                                    class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center border border-primary/20 shrink-0">
+                                    <span class="material-symbols-outlined text-primary">person</span>
+                                </div>
+                                <div>
+                                    <p class="font-serif text-lg text-text-main leading-none mb-1">Colaborador Local</p>
+                                    <p class="text-[10px] font-bold uppercase tracking-widest text-text-muted">Grupo
+                                        Petrópolis</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex shrink-0">
+                        <div
+                            class="w-[300px] sm:w-[350px] md:w-[450px] flex-shrink-0 bg-surface-light p-6 sm:p-8 rounded-3xl flex flex-col justify-between shadow-[0_10px_30px_rgba(0,0,0,0.04)] hover:shadow-[0_15px_40px_rgba(0,19,58,0.08)] border border-primary/10 hover:border-primary/40 transition-all duration-300 mx-4">
+                            <div class="flex text-primary mb-4 gap-1">
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star</span>
+                            </div>
+                            <p class="text-base md:text-lg font-body text-text-muted leading-relaxed mb-8">
+                                "Profissional incrível, com entregas de extrema qualidade, agilidade, proatividade...
+                                com perfil muito acolhedor, carismático e criativo."
+                            </p>
+                            <div class="flex items-center gap-4 mt-auto">
+                                <div
+                                    class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center border border-primary/20 shrink-0">
+                                    <span class="material-symbols-outlined text-primary">person</span>
+                                </div>
+                                <div>
+                                    <p class="font-serif text-lg text-text-main leading-none mb-1">Gabriel Marin Bim</p>
+                                    <p class="text-[10px] font-bold uppercase tracking-widest text-text-muted">Talent
+                                        Acquisition Manager</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div
+                            class="w-[300px] sm:w-[350px] md:w-[450px] flex-shrink-0 bg-surface-light p-6 sm:p-8 rounded-3xl flex flex-col justify-between shadow-[0_10px_30px_rgba(0,0,0,0.04)] hover:shadow-[0_15px_40px_rgba(0,19,58,0.08)] border border-primary/10 hover:border-primary/40 transition-all duration-300 mx-4">
+                            <div class="flex text-primary mb-4 gap-1">
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star</span>
+                            </div>
+                            <p class="text-base md:text-lg font-body text-text-muted leading-relaxed mb-8">
+                                "Gratidão por acreditar e atuar ativamente na construção de jornadas mais consistentes e
+                                humanas conosco!"
+                            </p>
+                            <div class="flex items-center gap-4 mt-auto">
+                                <div
+                                    class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center border border-primary/20 shrink-0">
+                                    <span class="material-symbols-outlined text-primary">person</span>
+                                </div>
+                                <div>
+                                    <p class="font-serif text-lg text-text-main leading-none mb-1">Daiany Monteiro</p>
+                                    <p class="text-[10px] font-bold uppercase tracking-widest text-text-muted">Gestão de
+                                        RH</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div
+                            class="w-[300px] sm:w-[350px] md:w-[450px] flex-shrink-0 bg-surface-light p-6 sm:p-8 rounded-3xl flex flex-col justify-between shadow-[0_10px_30px_rgba(0,0,0,0.04)] hover:shadow-[0_15px_40px_rgba(0,19,58,0.08)] border border-primary/10 hover:border-primary/40 transition-all duration-300 mx-4">
+                            <div class="flex text-primary mb-4 gap-1">
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star_half</span>
+                            </div>
+                            <p class="text-base md:text-lg font-body text-text-muted leading-relaxed mb-8">
+                                "As histórias reais compartilhadas no nosso negócio mostram a força e o orgulho de
+                                pertencer à equipe."
+                            </p>
+                            <div class="flex items-center gap-4 mt-auto">
+                                <div
+                                    class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center border border-primary/20 shrink-0">
+                                    <span class="material-symbols-outlined text-primary">person</span>
+                                </div>
+                                <div>
+                                    <p class="font-serif text-lg text-text-main leading-none mb-1">Colaborador Local</p>
+                                    <p class="text-[10px] font-bold uppercase tracking-widest text-text-muted">Grupo
+                                        Petrópolis</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="relative flex overflow-hidden w-full mask-fade-edges pt-4">
+                <div class="flex w-max animate-marquee-left hover:pause-animation">
+                    <div class="flex shrink-0">
+                        <div
+                            class="w-[300px] sm:w-[350px] md:w-[450px] flex-shrink-0 bg-surface-light p-6 sm:p-8 rounded-3xl flex flex-col justify-between shadow-[0_10px_30px_rgba(0,0,0,0.04)] hover:shadow-[0_15px_40px_rgba(0,19,58,0.08)] border border-primary/10 hover:border-primary/40 transition-all duration-300 mx-4">
+                            <div class="flex text-primary mb-4 gap-1">
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star</span>
+                            </div>
+                            <p class="text-base md:text-lg font-body text-text-muted leading-relaxed mb-8">
+                                "Uma parceira maravilhosa na execução de campanhas e ações de engajamento para
+                                fortalecer os vínculos da nossa equipe."
+                            </p>
+                            <div class="flex items-center gap-4 mt-auto">
+                                <div
+                                    class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center border border-primary/20 shrink-0">
+                                    <span class="material-symbols-outlined text-primary">person</span>
+                                </div>
+                                <div>
+                                    <p class="font-serif text-lg text-text-main leading-none mb-1">Ana Carolina S.</p>
+                                    <p class="text-[10px] font-bold uppercase tracking-widest text-text-muted">Educação
+                                        Corporativa</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div
+                            class="w-[300px] sm:w-[350px] md:w-[450px] flex-shrink-0 bg-surface-light p-6 sm:p-8 rounded-3xl flex flex-col justify-between shadow-[0_10px_30px_rgba(0,0,0,0.04)] hover:shadow-[0_15px_40px_rgba(0,19,58,0.08)] border border-primary/10 hover:border-primary/40 transition-all duration-300 mx-4">
+                            <div class="flex text-primary mb-4 gap-1">
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star</span>
+                            </div>
+                            <p class="text-base md:text-lg font-body text-text-muted leading-relaxed mb-8">
+                                "Sempre encontrando as melhores soluções de comunicação num ambiente complexo, dando
+                                significado para a trajetória das pessoas."
+                            </p>
+                            <div class="flex items-center gap-4 mt-auto">
+                                <div
+                                    class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center border border-primary/20 shrink-0">
+                                    <span class="material-symbols-outlined text-primary">person</span>
+                                </div>
+                                <div>
+                                    <p class="font-serif text-lg text-text-main leading-none mb-1">Colega de Trabalho
+                                    </p>
+                                    <p class="text-[10px] font-bold uppercase tracking-widest text-text-muted">Cultura &
+                                        Engajamento</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div
+                            class="w-[300px] sm:w-[350px] md:w-[450px] flex-shrink-0 bg-surface-light p-6 sm:p-8 rounded-3xl flex flex-col justify-between shadow-[0_10px_30px_rgba(0,0,0,0.04)] hover:shadow-[0_15px_40px_rgba(0,19,58,0.08)] border border-primary/10 hover:border-primary/40 transition-all duration-300 mx-4">
+                            <div class="flex text-primary mb-4 gap-1">
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star_half</span>
+                            </div>
+                            <p class="text-base md:text-lg font-body text-text-muted leading-relaxed mb-8">
+                                "Gosto muito de ver como a estratégia não fica só no discurso bonito, ela vira prática
+                                viva, canais bem gerenciados e experiências que marcam."
+                            </p>
+                            <div class="flex items-center gap-4 mt-auto">
+                                <div
+                                    class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center border border-primary/20 shrink-0">
+                                    <span class="material-symbols-outlined text-primary">person</span>
+                                </div>
+                                <div>
+                                    <p class="font-serif text-lg text-text-main leading-none mb-1">Parceiro de Negócios
+                                    </p>
+                                    <p class="text-[10px] font-bold uppercase tracking-widest text-text-muted">
+                                        Estratégia de RH</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex shrink-0">
+                        <div
+                            class="w-[300px] sm:w-[350px] md:w-[450px] flex-shrink-0 bg-surface-light p-6 sm:p-8 rounded-3xl flex flex-col justify-between shadow-[0_10px_30px_rgba(0,0,0,0.04)] hover:shadow-[0_15px_40px_rgba(0,19,58,0.08)] border border-primary/10 hover:border-primary/40 transition-all duration-300 mx-4">
+                            <div class="flex text-primary mb-4 gap-1">
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star</span>
+                            </div>
+                            <p class="text-base md:text-lg font-body text-text-muted leading-relaxed mb-8">
+                                "Uma parceira maravilhosa na execução de campanhas e ações de engajamento para
+                                fortalecer os vínculos da nossa equipe."
+                            </p>
+                            <div class="flex items-center gap-4 mt-auto">
+                                <div
+                                    class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center border border-primary/20 shrink-0">
+                                    <span class="material-symbols-outlined text-primary">person</span>
+                                </div>
+                                <div>
+                                    <p class="font-serif text-lg text-text-main leading-none mb-1">Ana Carolina S.</p>
+                                    <p class="text-[10px] font-bold uppercase tracking-widest text-text-muted">Educação
+                                        Corporativa</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div
+                            class="w-[300px] sm:w-[350px] md:w-[450px] flex-shrink-0 bg-surface-light p-6 sm:p-8 rounded-3xl flex flex-col justify-between shadow-[0_10px_30px_rgba(0,0,0,0.04)] hover:shadow-[0_15px_40px_rgba(0,19,58,0.08)] border border-primary/10 hover:border-primary/40 transition-all duration-300 mx-4">
+                            <div class="flex text-primary mb-4 gap-1">
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star</span>
+                            </div>
+                            <p class="text-base md:text-lg font-body text-text-muted leading-relaxed mb-8">
+                                "Sempre encontrando as melhores soluções de comunicação num ambiente complexo, dando
+                                significado para a trajetória das pessoas."
+                            </p>
+                            <div class="flex items-center gap-4 mt-auto">
+                                <div
+                                    class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center border border-primary/20 shrink-0">
+                                    <span class="material-symbols-outlined text-primary">person</span>
+                                </div>
+                                <div>
+                                    <p class="font-serif text-lg text-text-main leading-none mb-1">Colega de Trabalho
+                                    </p>
+                                    <p class="text-[10px] font-bold uppercase tracking-widest text-text-muted">Cultura &
+                                        Engajamento</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div
+                            class="w-[300px] sm:w-[350px] md:w-[450px] flex-shrink-0 bg-surface-light p-6 sm:p-8 rounded-3xl flex flex-col justify-between shadow-[0_10px_30px_rgba(0,0,0,0.04)] hover:shadow-[0_15px_40px_rgba(0,19,58,0.08)] border border-primary/10 hover:border-primary/40 transition-all duration-300 mx-4">
+                            <div class="flex text-primary mb-4 gap-1">
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined text-xl"
+                                    style="font-variation-settings: 'FILL' 1;">star_half</span>
+                            </div>
+                            <p class="text-base md:text-lg font-body text-text-muted leading-relaxed mb-8">
+                                "Gosto muito de ver como a estratégia não fica só no discurso bonito, ela vira prática
+                                viva, canais bem gerenciados e experiências que marcam."
+                            </p>
+                            <div class="flex items-center gap-4 mt-auto">
+                                <div
+                                    class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center border border-primary/20 shrink-0">
+                                    <span class="material-symbols-outlined text-primary">person</span>
+                                </div>
+                                <div>
+                                    <p class="font-serif text-lg text-text-main leading-none mb-1">Parceiro de Negócios
+                                    </p>
+                                    <p class="text-[10px] font-bold uppercase tracking-widest text-text-muted">
+                                        Estratégia de RH</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <section id="contact" class="max-w-screen-xl mx-auto px-4 sm:px-8 py-16 md:py-24">
+            <div
+                class="bg-surface-light rounded-[2rem] p-6 sm:p-12 lg:p-20 grid grid-cols-1 lg:grid-cols-2 gap-10 md:gap-16 border border-primary/10 shadow-[0_20px_50px_rgba(0,0,0,0.05)] relative overflow-hidden">
+
+                <div class="relative z-10 flex flex-col justify-center">
+                    <h2 class="text-4xl md:text-6xl font-serif text-text-main mb-6 md:mb-8 leading-tight">Vamos
+                        fortalecer a sua <br /><span class="text-glow font-bold">marca empregadora.</span></h2>
+                    <p class="text-text-muted text-base md:text-lg mb-10 md:mb-12 leading-relaxed max-w-sm">Se você
+                        busca organizar o caos e criar experiências culturais que dão significado à jornada do
+                        colaborador, vamos conversar.
+                    </p>
+                    <div class="space-y-6">
+                        <a class="flex items-center gap-4 group"
+                            href="https://www.linkedin.com/in/isabela-della-torre-a79a5b16b" target="_blank">
+                            <div
+                                class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center transition-all shrink-0">
+                                <span class="material-symbols-outlined text-primary text-xl">link</span>
+                            </div>
+                            <span class="font-semibold text-text-muted break-all">Conectar no LinkedIn</span>
+                        </a>
+                        <a class="flex items-center gap-4 group" href="mailto:isabeladtm@hotmail.com">
+                            <div
+                                class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center transition-all shrink-0">
+                                <span class="material-symbols-outlined text-primary text-xl">alternate_email</span>
+                            </div>
+                            <span class="font-semibold text-text-muted break-all">isabeladtm@hotmail.com</span>
+                        </a>
+                        <div class="flex items-center gap-4 group">
+                            <div
+                                class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center transition-all shrink-0">
+                                <span class="material-symbols-outlined text-primary text-xl">location_on</span>
+                            </div>
+                            <span class="font-semibold text-text-muted">Campinas, São Paulo, Brasil</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div
+                    class="bg-surface-bg backdrop-blur-md p-6 sm:p-8 rounded-2xl shadow-[0_10px_40px_rgba(0,0,0,0.05)] relative z-10 border border-primary/20 transition-all flex flex-col justify-center min-h-[350px]">
+
+                    <form id="contactForm" class="space-y-6 w-full transition-opacity duration-500">
+                        <div>
+                            <label class="block text-[10px] font-bold uppercase tracking-widest mb-2 text-text-main">Seu
+                                Nome</label>
+                            <input name="name" required
+                                class="w-full bg-white border-0 border-b border-primary/40 focus:ring-0 focus:border-primary text-text-main px-4 py-3 text-sm placeholder:text-text-muted/40 transition-all outline-none"
+                                placeholder="Nome Completo" type="text" />
+                        </div>
+                        <div>
+                            <label
+                                class="block text-[10px] font-bold uppercase tracking-widest mb-2 text-text-main">E-mail</label>
+                            <input name="email" required
+                                class="w-full bg-white border-0 border-b border-primary/40 focus:ring-0 focus:border-primary text-text-main px-4 py-3 text-sm placeholder:text-text-muted/40 transition-all outline-none"
+                                placeholder="seu@email.com" type="email" />
+                        </div>
+                        <div>
+                            <label
+                                class="block text-[10px] font-bold uppercase tracking-widest mb-2 text-text-main">Sobre
+                                Marca Empregadora / Comunicação</label>
+                            <textarea name="message" required
+                                class="w-full bg-white border-0 border-b border-primary/40 focus:ring-0 focus:border-primary text-text-main px-4 py-3 text-sm placeholder:text-text-muted/40 transition-all outline-none resize-none"
+                                placeholder="Gostaria de falar sobre..." rows="3"></textarea>
+                        </div>
+                        <button id="submitBtn" type="submit"
+                            class="w-full bg-primary text-white py-4 rounded-xl font-bold text-lg shadow-[0_4px_15px_rgba(0,19,58,0.2)] hover:shadow-[0_8px_25px_rgba(0,19,58,0.4)] transition-all hover:-translate-y-1 active:scale-95 flex items-center justify-center gap-2">
+                            <span>Enviar Mensagem</span>
+                        </button>
+                    </form>
+
+                    <div id="successMessage" class="hidden text-center py-8 animate-fade-up w-full">
+                        <div
+                            class="w-20 h-20 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6 border-2 border-primary shadow-[0_4px_15px_rgba(0,19,58,0.2)]">
+                            <span class="material-symbols-outlined text-primary text-4xl">check_circle</span>
+                        </div>
+                        <h3 class="text-3xl font-serif text-text-main mb-3">Mensagem Enviada!</h3>
+                        <p class="text-text-muted text-sm md:text-base leading-relaxed">Obrigada pelo contato. Recebi a
+                            sua mensagem e retornarei em breve para falarmos sobre cultura e engajamento.</p>
+                        <button onclick="resetForm()"
+                            class="mt-8 text-[10px] md:text-[12px] font-bold uppercase tracking-widest text-text-main hover:text-primary transition-all">Enviar
+                            nova mensagem</button>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="w-full bg-surface-alt border-t border-primary/10 relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-t from-primary/5 to-transparent pointer-events-none"></div>
+        <div
+            class="grid grid-cols-1 md:grid-cols-4 gap-12 px-6 md:px-12 py-16 md:py-20 max-w-screen-2xl mx-auto relative z-10">
+            <div class="col-span-1 md:col-span-2 space-y-6">
+                <div class="text-3xl font-serif text-text-main flex items-center gap-2">Isabela Della Torre<span
+                        class="text-primary">.</span></div>
+                <p class="text-text-muted font-body text-sm leading-relaxed max-w-xs">Comunicação | Cultura | Marca
+                    empregadora | Engajamento. Transformando cultura em ação.</p>
+            </div>
+            <div class="flex flex-col gap-4">
+                <span class="text-[10px] font-bold uppercase tracking-[0.2em] text-text-main mb-2">Explorar</span>
+                <a class="text-text-muted hover:text-primary transition-all text-sm" href="#insights">Expertise</a>
+                <a class="text-text-muted hover:text-primary transition-all text-sm" href="#services">Metodologia</a>
+                <a class="text-text-muted hover:text-primary transition-all text-sm" href="#contact">Contato</a>
+            </div>
+            <div class="flex flex-col gap-4">
+                <span class="text-[10px] font-bold uppercase tracking-[0.2em] text-text-main mb-2">Conectar</span>
+                <a class="text-text-muted hover:text-primary transition-all text-sm"
+                    href="https://www.linkedin.com/in/isabela-della-torre-a79a5b16b" target="_blank">LinkedIn</a>
+                <a class="text-text-muted hover:text-primary transition-all text-sm"
+                    href="mailto:isabeladtm@hotmail.com">Email</a>
+            </div>
+        </div>
+        <div class="max-w-screen-2xl mx-auto px-6 md:px-12 pb-12 relative z-10">
+            <div
+                class="border-t border-primary/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-[10px] font-bold uppercase tracking-widest text-text-muted text-center md:text-left">
+                <span>© 2026 Isabela Della Torre. Todos os direitos reservados.</span>
+                <div class="flex gap-6">
+                    <span
+                        class="material-symbols-outlined text-base hover:text-primary transition-all cursor-pointer">campaign</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        let lenis;
+
+        document.addEventListener('DOMContentLoaded', function () {
+            // Initialize Lenis for smooth scrolling
+            lenis = new Lenis();
+
+            lenis.on('scroll', (e) => {
+                // console.log(e);
+            });
+
+            lenis.start();
+
+            function raf(time) {
+                lenis.raf(time);
+                requestAnimationFrame(raf);
+            }
+
+            requestAnimationFrame(raf);
+
+            // Handle desktop nav links
+            const navLinks = document.querySelectorAll('nav a[href^="#"]');
+            navLinks.forEach(link => {
+                link.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    const target = link.getAttribute('href');
+                    lenis.scrollTo(target);
+                });
+            });
+
+            const mobileMenuToggle = document.getElementById('mobileMenuToggle');
+            const mobileMenu = document.getElementById('mobileMenu');
+            const menuIcon = document.getElementById('menuIcon');
+            const mobileLinks = document.querySelectorAll('.mobile-link');
+            let isMenuOpen = false;
+
+            function toggleMenu() {
+                isMenuOpen = !isMenuOpen;
+                if (isMenuOpen) {
+                    mobileMenu.classList.remove('opacity-0', 'pointer-events-none');
+                    mobileMenu.classList.add('opacity-100', 'pointer-events-auto');
+                    menuIcon.textContent = 'close';
+                    document.body.style.overflow = 'hidden';
+                } else {
+                    mobileMenu.classList.add('opacity-0', 'pointer-events-none');
+                    mobileMenu.classList.remove('opacity-100', 'pointer-events-auto');
+                    menuIcon.textContent = 'menu';
+                    document.body.style.overflow = '';
+                }
+            }
+
+            mobileMenuToggle.addEventListener('click', toggleMenu);
+
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    const target = link.getAttribute('href');
+                    if (isMenuOpen) toggleMenu();
+                    setTimeout(() => {
+                        lenis.scrollTo(target);
+                    }, 300); // Wait for menu to close
+                });
+            });
+        });
+
+        document.getElementById('contactForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+
+            const btn = document.getElementById('submitBtn');
+            const form = document.getElementById('contactForm');
+            const successMsg = document.getElementById('successMessage');
+
+            btn.innerHTML = '<span class="material-symbols-outlined animate-spin text-xl">progress_activity</span> Enviando...';
+            btn.disabled = true;
+            btn.classList.add('opacity-80', 'cursor-not-allowed');
+
+            setTimeout(() => {
+                form.style.opacity = '0';
+
+                setTimeout(() => {
+                    form.classList.add('hidden');
+                    successMsg.classList.remove('hidden');
+                }, 300);
+
+            }, 1500);
+        });
+
+        function resetForm() {
+            const btn = document.getElementById('submitBtn');
+            const form = document.getElementById('contactForm');
+            const successMsg = document.getElementById('successMessage');
+
+            form.reset();
+            form.style.opacity = '1';
+
+            btn.innerHTML = '<span>Enviar Mensagem</span>';
+            btn.disabled = false;
+            btn.classList.remove('opacity-80', 'cursor-not-allowed');
+
+            successMsg.classList.add('hidden');
+            form.classList.remove('hidden');
+        }
+    </script>
+</body>
+
+</html>
